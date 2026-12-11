@@ -164,16 +164,6 @@ CCTV3,http://47.97.252.137:8088/tvlive/cctv3hd.m3u8?node=10
 CCTV3,http://47.97.252.137:8088/tvlive/cctv3hd.m3u8?node=11
 CCTV3,http://38.75.136.137:98/gslb/dsdqpub/cctv3hd.m3u8?auth=tvzb260306
 CCTV3,rtsp://118.212.169.134/PLTV/88888888/224/3221227255/10000100000000060000000000746031_0.smil?jxdx
-CCTV3,http://121.199.48.54/live1/jsbv2b.m3u8?id=cctv3hd&usign=InbxNEsiI7mcRnFAOtOR2w
-CCTV3,http://121.199.48.54/live1/dsdq.m3u8?id=cctv3hd&usign=InbxNEsiI7mcRnFAOtOR2w
-CCTV3,http://121.199.48.54/live1/zbdq2.m3u8?id=cctv3hd&usign=InbxNEsiI7mcRnFAOtOR2w
-CCTV3,http://121.199.48.54/live1/zbdq1.m3u8?id=cctv3hd&usign=InbxNEsiI7mcRnFAOtOR2w
-CCTV3,http://121.199.48.54/live1/zbdq3.m3u8?id=cctv3hd&usign=InbxNEsiI7mcRnFAOtOR2w
-CCTV3,http://121.199.48.54/live1/zbdq4.m3u8?id=cctv3hd&usign=InbxNEsiI7mcRnFAOtOR2w
-CCTV3,http://121.199.48.54/live1/zbdq5.m3u8?id=cctv3hd&usign=InbxNEsiI7mcRnFAOtOR2w
-CCTV3,http://121.199.48.54/live1/jsbv1.m3u8?id=cctv3hd&usign=InbxNEsiI7mcRnFAOtOR2w
-CCTV3,http://121.199.48.54/live1/zbdq6.m3u8?id=cctv3hd&usign=InbxNEsiI7mcRnFAOtOR2w
-CCTV3,http://121.199.48.54/live1/zbdq7.m3u8?id=cctv3hd&usign=InbxNEsiI7mcRnFAOtOR2w
 CCTV4,http://115.153.254.81/PLTV/88888888/224/3221226838/59814684.smil/index.m3u8?fmt=ts2hls
 CCTV4,rtsp://118.212.169.134/PLTV/88888888/224/3221227022/10000100000000060000000000571118_0.smil?jxdx
 CCTV4,http://47.97.252.137:8088/tvlive/cctv4hd.m3u8?node=2
