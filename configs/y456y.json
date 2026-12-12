@@ -6,7 +6,7 @@
   "sites": [
     {
       "key": "Douban",
-      "name": "🌕️┆片单┆精选",
+      "name": "影视仓",
       "type": 3,
       "api": "csp_PianDan",
       "searchable": 1,
@@ -19,16 +19,7 @@
           "tmdb": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/yAKC/tmdb.json"
         }
       }
-    },
-    {
-      "key": "YGP",
-      "name": "🔔┆新片┆预告",
-      "type": 3,
-      "api": "csp_YGP",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+    },
     {
       "key": "FishConfig",
       "name": "🍼┆设置┆中心",
