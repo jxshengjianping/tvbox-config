@@ -31,6 +31,14 @@
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config/master/configs/baohe.json",
       "name": "💓建平┃宝盒💓"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config/master/configs/jinyu.json",
+      "name": "💓建平┃金鱼💓"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config/master/configs/junge.json",
+      "name": "💓建平┃俊哥💓"
     }
   ]
 }
