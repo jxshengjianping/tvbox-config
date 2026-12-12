@@ -6,7 +6,7 @@
   "sites": [
     {
       "key": "Douban",
-      "name": "影视仓",
+      "name": "🌕️┆豆瓣┆新片",
       "type": 3,
       "api": "csp_PianDan",
       "searchable": 1,
